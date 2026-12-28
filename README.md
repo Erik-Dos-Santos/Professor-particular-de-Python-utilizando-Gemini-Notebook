@@ -156,10 +156,8 @@ As fontes abaixo foram escolhidas por combinarem **documentação oficial**, **i
 ## 📂 Arquivos deste Repositório
 
 - `README.md` — Documentação completa do segundo cérebro.
-- `materiais/` — Materiais/PDFs baixados que foram usados como fontes.
 - `mapa-mental.png` — Mapa mental gerado pelo notebook.
 - `slides.pdf` — Apresentação de slides gerada pelo notebook.
-- `prints/` — Capturas de tela do chat comprovando as respostas com citações.
 
 ---
 
